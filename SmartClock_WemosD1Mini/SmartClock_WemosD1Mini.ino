@@ -32,12 +32,12 @@
 #include <LittleFS.h>
 
 // ================= WIFI RUMAH UNTUK NTP =================
-const char* WIFI_SSID = "Mayati Lt 1";
-const char* WIFI_PASSWORD = "gariskeras";
+const char* WIFI_SSID = "INPUT_NAMA_WIFI";
+const char* WIFI_PASSWORD = "INPUT_NAMA_PASSWORD";
 
 // ================= ACCESS POINT WEB SETUP =================
-const char* AP_SSID = "BATCOMPUTER";
-const char* AP_PASSWORD = "batclock123";  // minimal 8 karakter
+const char* AP_SSID = "BUAT_NAMA_AP_BEBAS";
+const char* AP_PASSWORD = "ATUR_PASSWORD_BEBAS";  // minimal 8 karakter
 
 ESP8266WebServer server(80);
 
